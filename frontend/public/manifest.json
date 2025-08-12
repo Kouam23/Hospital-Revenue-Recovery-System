@@ -1,0 +1,30 @@
+{
+  "short_name": "Hospital Revenue",
+  "name": "Hospital Revenue Recovery System",
+  "description": "Professional healthcare revenue management with stunning modern design",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0ea5e9",
+  "background_color": "#f0f9ff",
+  "orientation": "portrait-primary",
+  "categories": ["business", "medical", "productivity"],
+  "lang": "en",
+  "dir": "ltr"
+} 
